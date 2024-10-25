@@ -39,7 +39,7 @@ mkdir -p "$EXTRACT_DIR" && cd "$EXTRACT_DIR"
 if [[ -f /etc/lsb-release ]]; then
     # Exit if not 20.04 or 22.04
     source /etc/lsb-release
-    if [[ "$DISTRIB_RELEASE" != "20.04" && "$DISTRIB_RELEASE" != "22.04" ]]; then
+    if [[ "$DISTRIB_RELEASE" != "20.04" && "$DISTRIB_RELEASE" != "22.04" && "$DISTRIB_RELEASE" != "24.04" ]]; then
         echo "ERROR: Unsupported Ubuntu version."
         exit 1
     fi

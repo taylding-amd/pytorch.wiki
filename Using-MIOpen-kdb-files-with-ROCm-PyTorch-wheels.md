@@ -4,7 +4,9 @@ Starting from ROCm5.5, MIOpen .kdb files can be used with ROCm PyTorch wheels. H
 
 NOTE: This is an "alpha" feature.
 
-Helper script: [install_kdb_files_for_pytorch_wheels.sh](https://raw.githubusercontent.com/wiki/ROCmSoftwarePlatform/pytorch/files/install_kdb_files_for_pytorch_wheels.sh)
+Original Helper script: [install_kdb_files_for_pytorch_wheels.sh](https://raw.githubusercontent.com/wiki/ROCmSoftwarePlatform/pytorch/files/install_kdb_files_for_pytorch_wheels.sh)
+
+New Helper script 2: [install_kdb_files_for_pytorch_wheels.sh](https://raw.githubusercontent.com/wiki/taylding-amd/pytorch/files/install_kdb_files_for_pytorch_wheels.sh)
 
 Usage: <br/>
 After installing ROCm PyTorch wheels:
